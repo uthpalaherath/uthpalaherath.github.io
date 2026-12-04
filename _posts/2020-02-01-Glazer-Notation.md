@@ -4,9 +4,6 @@ excerpt: Classification of Perovskites of different symmetries based on their at
 date: 2020-02-01
 toc: true
 tags:
-  - tutorials
-  - physics
-  - condensed-matter-physics
 header:
   teaser: /assets/media/2020-02-01-Glazer-Notation/c8na00416a-f3_hi-res.png
 ---
@@ -19,7 +16,7 @@ Perovskites are structures that take the form ABX$_3$ structure (E.g.- SrVO$_3$,
 
 ![The structure of the Perovskite ABX$_3$](/assets/media/2020-02-01-Glazer-Notation/c8na00416a-f3_hi-res.png)
 
-<sup>**Image source**: Yi et al.[^1] </sup>
+<sup>**Image source**: Yi et al. (2019)[^1] </sup>
 
 # Octahedral tilting
 
@@ -34,8 +31,7 @@ where, r$_A$, r$_B$ and r$_X$ are the ionic radii of the ions. t = 1 is a perfec
 The following figure displays octahedral tilting and its effects[^2].
 
 ![Octahedral tilting and its effects](/assets/media/2020-02-01-Glazer-Notation/c8tc02976h-f10_hi-res.png)
-
-
+<sup>**Image source**: Butler, K. (2018)[^2] </sup>
 
 # Notation
 
@@ -49,6 +45,7 @@ $$
 - There exists 15 tilt systems for perovskites. The following is an example.
 
 ![Tilt phases of AB$X_3$ halides. A-light brown, B-green, X-dark brown](/assets/media/2020-02-01-Glazer-Notation/image-20200203144305076.png)
+<sup>**Image source**: Shojaei, F. & Yin, W.-J. (2018)[^3] </sup>
 
 | Structure | Glazer notation                |
 | :-------: | :----------------------------- |
@@ -63,6 +60,7 @@ Table 1: The Glazer notations for the halide perovskite structures in the previo
 The following table summarizes the different types of tilting possible for different space groups[^3].
 
 ![Glazer notation table ](/assets/media/2020-02-01-Glazer-Notation/image-20200203140523807.png)
+
 # References
 
 [^1]: Yi, Z., Ladi, N., Shai, X., Li, H., Shen, Y., & Wang, M. (2019). Will organic–inorganic hybrid halide lead perovskites be eliminated from optoelectronic applications?*Nanoscale Adv., 1*, 1276-1289.
